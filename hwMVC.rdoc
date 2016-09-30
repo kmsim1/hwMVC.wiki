@@ -1,6 +1,6 @@
 # hwMVC 구조
 
-* src/
+* *src/*
 *controller*
  -DoLogin.java
  -DoRegister.java
