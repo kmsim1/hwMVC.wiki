@@ -6,9 +6,11 @@
  -DoLogin.java
  -DoRegister.java
  -Home.java
- *model*
+
+*model*
  -Customer.java
- *service*
+
+*service*
  -CustomerService.java
 
 **WebContent/*
