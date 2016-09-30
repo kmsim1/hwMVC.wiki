@@ -1,4 +1,4 @@
-= # hwMVC 구조
+=hwMVC 구조
  src/
  *controller*
  -DoLogin.java
