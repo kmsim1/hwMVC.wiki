@@ -2,7 +2,7 @@
 *  src/
 
 
- *controller*
+*controller*
  -DoLogin.java
  -DoRegister.java
  -Home.java
