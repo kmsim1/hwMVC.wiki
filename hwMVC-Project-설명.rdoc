@@ -23,8 +23,7 @@ Service
  Controller가 제공받는 Service를 위한 코드 : CustomerService.java
  
 
-
-sdfsdfsdfsdf
+Main Page인 index.jsp가 view되어지며 하이퍼링크를 통해 로그인 page(loginform.jsp)와 회원가입 page(registerForm.jsp)로 이동된다.
 
 
 
