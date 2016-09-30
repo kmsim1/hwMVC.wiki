@@ -23,7 +23,16 @@ Service
  Controller가 제공받는 Service를 위한 코드 : CustomerService.java
  
 
-Main Page인 index.jsp가 view되어지며 하이퍼링크를 통해 로그인 page(loginform.jsp)와 회원가입 page(registerForm.jsp)로 이동된다.
+Main Page인 index.jsp가 view되어지며 하이퍼링크를 통해 로그인 화면(loginform.jsp)와 회원가입 화면(registerForm.jsp)으로 이동된다. 그리고 Home.java에서 Form데이터의 action값을 읽어와 알맞는 page를 view 해준다.
+
+먼저 회원가입 화면(registerForm.jsp)에서 사용자가 가입을 하면 DoRegister.java에서 Customer객체를 생성하여 CustomerService.java에 있는 HashMap 자료구조인 customers에 key : ID, value : Customer객체 형식으로 저장되어 자료가 관리되어진다.
+회원가입 시 입력한 ID를 검사하여 이미 등록이 되어있으면 HashMap에 객체가 저장되지 않고 회원가입 실패 page인 error.jsp로 RequestDispatcher객체를 이용해 Forwarding 되어지며 정상적으로 가입을 하면 registerSuccess.jsp로 Forwarding되어진다.
+checkCustomer(Customer customer)메소드는 boolean타입으로 회원가입을 진행할 때 이미 가입되어진 ID가 있는지 판별하는 메소드이다.
+
+로그인 화면(loginform.jsp)에서는 ID, Password를 입력받아 로그인을 진행한다. form데이터는 password가 있으므로 doPost로 전송되며 DoLogin.java에서는 CustomerService객체를 참조해 ID값을 이용하여 customers에서 일치하는 정보가 있는지 findCustomer, login 메소드를 이용하여 검사한다. findCustomer(String id) 메소드로 사용자가 입력한 ID에 맞는 customer 정보를 찾아서 리턴해주며 login(String id, String password)메소드에서는 리턴 값을 받아와 ID에 맞는 Password를 입력했는지 검사 후 맞으면 로그인이 진행된다. 
+
+일치하는 ID가 없으면 loginFail.jsp / 입력한 ID와 일치하는 Customer 객체가 있으면 loginSuccess.jsp로 Forwarding 되어진다. 그리고 loginSuccess.jsp에는 회원가입시 입력하였던 정보들을 view해준다.
+
 
 
 
