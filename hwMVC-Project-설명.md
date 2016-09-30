@@ -9,9 +9,12 @@ View
  사용자에게 보여주는 page들을 jsp Expression Language를 이용하여 작성하였다.
 
  -로그인 성공/실패 시 보여주는 page : loginSuccess.jsp / loginFail.jsp
-  -회원가입 성공 시 보여주는 page : registerSuccess.jsp
- -로그인/회원가입 page : loginform.jsp / registerForm.jsp
- -에러 및 회원가입 실패 시 로딩되는 page : error.jsp
+ 
+-회원가입 성공 시 보여주는 page : registerSuccess.jsp
+ 
+-로그인/회원가입 page : loginform.jsp / registerForm.jsp
+ 
+-에러 및 회원가입 실패 시 로딩되는 page : error.jsp
 
 Controller
  view에서 어떠한 이벤트를 발생시켰을 때 내부적인 연산 등이 있다. 즉 view에 출력하기 위해 사용됨.
