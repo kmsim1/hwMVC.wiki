@@ -1,12 +1,13 @@
 # hwMVC 구조
 
 * src/
-((*controler*))
+*controller*
  -DoLogin.java
  -DoRegister.java
  -Home.java
 
-((*model*))
+*model*
 -Customer.java
 
-((*service*))
+*service*
+-
