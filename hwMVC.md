@@ -1,7 +1,7 @@
 # hwMVC 구조
 
 * src/
-controller
+1. controller
 -DoLogin.java
 -DoRegister.java
 -Home.java
