@@ -14,6 +14,11 @@
  loginform.jsp
  registerForm.jsp
  loginSuccess.jsp
- -registerSuccess.jsp
- -loginFail
- -error.jsp
+ registerSuccess.jsp
+ loginFail.jsp
+ error.jsp
+
+= hwMVC 설명
+
+MVC 디자인 패턴으로 설계한 로그인/회원가입 기능을 가지고 있는 프로젝트이다.
+
