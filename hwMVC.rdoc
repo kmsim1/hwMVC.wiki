@@ -10,3 +10,5 @@
  -CustomerService.java
 
 * *WebContent/*
+ -index.jsp
+*view*
