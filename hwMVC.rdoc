@@ -6,7 +6,6 @@
  -DoLogin.java
  -DoRegister.java
  -Home.java
-
 *model*
  -Customer.java
 
